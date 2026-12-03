@@ -18,6 +18,8 @@ interface Animal {
     private void breathe() {
         System.out.println("The animal is breathing.");
     }
+    //if there is a method with same name in interface and abstract class then the method in abstract class will be called
+    //if twoo interfaces have same method name then the class implementing both interfaces will have to override that method
 }
 
 //extends will have priority over implemetnts
