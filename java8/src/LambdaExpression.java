@@ -1,3 +1,5 @@
+package src;
+
 import java.util.ArrayList;
 
 interface MyInterface {
@@ -10,7 +12,7 @@ interface Addition {
 
 public class LambdaExpression {
     public static void main(String[] args) {
-        
+
         //labda with no parameter
         Runnable r1 = () -> {
             System.out.println("Hello World");
@@ -18,7 +20,7 @@ public class LambdaExpression {
         r1.run();
         //here we are using lambda expression to implement a functional interface Runnable
 
-        
+
         //lambda with parameter
         MyInterface mi = (name) -> {
             System.out.println("Hello " + name);

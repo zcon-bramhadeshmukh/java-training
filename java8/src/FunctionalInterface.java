@@ -1,4 +1,6 @@
-interface MyInterface {
+package src;
+
+interface MyInterface2 {
 
     void myMethod(String name);
 
@@ -16,9 +18,9 @@ interface MyInterface {
 public class FunctionalInterface {
 
     public static void main(String[] args) {
-        MyInterface.staticMethod();
+        MyInterface2.staticMethod();
 
-        MyInterface myInterface = (name) -> {
+        MyInterface2 myInterface = (name) -> {
             System.out.println("Hello " + name);
         };
         myInterface.myMethod("Bramha");

@@ -1,3 +1,4 @@
+package src;
 
 import java.util.Arrays;
 import java.util.List;
@@ -44,7 +45,7 @@ public class ExCollectors {
         System.out.println("Reducing subject: " + list.stream().collect(Collectors.reducing("", (s1, s2) -> s1 + s2)));
 
         //summarizingInt() - summarize all the int in stream with count, sum, min, average and max; similaarly fo long and double
-        System.out.println("Summarizing subject: " + list.stream().collect(Collectors.summarizingInt(s-> s.length())));
+        System.out.println("Summarizing subject: " + list.stream().collect(Collectors.summarizingInt(s -> s.length())));
 
         //toUnmodifiableList() - returns an unmodifiable List containing the elements of the stream
         List<String> unmodifiableList = list.stream().collect(Collectors.toUnmodifiableList());

@@ -1,14 +1,14 @@
+package src;
+
 import java.util.function.BiFunction;
 import java.util.function.Function;
 
-interface MyInterface {
-    void myMethod(String name);
-}
 
 class MyClass {
     MyClass(String name) {
         System.out.println("constructor called");
     }
+
     public void myMethod(String name) {
         System.out.println("Hello " + name);
     }
@@ -39,6 +39,6 @@ public class MethodReference {
         //method reference to constructor
         MyInterface myInterface2 = MyClass::new;
         myInterface2.myMethod("Bramha");
-        
+
     }
 }

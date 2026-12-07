@@ -1,3 +1,4 @@
+package src;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -100,7 +101,7 @@ public class ExStream {
         System.out.println("Empty stream: " + Stream.empty().toList());
 
         //cancat() - used to concatenate two streams
-        System.out.println("Concatenated stream: " + Stream.concat(Stream.of(1,2,3,3,4), Stream.of(5,6,7,8)).toList());
+        System.out.println("Concatenated stream: " + Stream.concat(Stream.of(1, 2, 3, 3, 4), Stream.of(5, 6, 7, 8)).toList());
 
         // short circuiting operations
         //anyMatch()
@@ -122,6 +123,13 @@ public class ExStream {
         //findAny()
         Integer any = list.stream().findAny().orElse(null);
         System.out.println("Any number: " + any);
+
+        List<Integer> result = Stream.of(10, 20, 30)
+                .filter(x -> x > 15)
+                .map(x -> x * 2)
+                .limit(1)
+                .toList();
+        System.out.println(result);
     }
 }
 
