@@ -1,3 +1,5 @@
+package src;
+
 public class ExThread extends Thread {
 
     String name;
