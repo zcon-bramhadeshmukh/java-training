@@ -217,3 +217,13 @@ public class EmployeeAnalysis {
 
     }
 }
+
+/*
+output:
+{Engineering=89333.33333333333, Finance=76000.0, Marketing=64000.0}
+{Engineering=[AWS, Docker, Java, Kubernetes, Python, SQL, Spring], Finance=[Accounting, Excel, Python, SQL, Tax], HR=[Analytics, Communication, Excel, Recruitment], Marketing=[Analytics, Content, SEO, Social Media]}
+[Kate, Mia, Noah]
+{Finance=6.666666666666667, Engineering=5.5, Marketing=4.0}
+{Excel=4, Communication=3, Java=3, SEO=3, SQL=3, Accounting=2, Analytics=2, Content=2, Python=2, Recruitment=2}
+[HR, Marketing, Finance, Engineering]
+ */
