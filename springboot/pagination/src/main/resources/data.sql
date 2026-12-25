@@ -1,0 +1,16 @@
+INSERT INTO product (name, category, price, available) VALUES
+                                                           ('Wireless Mouse', 'Electronics', 599, true),
+                                                           ('Mechanical Keyboard', 'Electronics', 2499, true),
+                                                           ('USB-C Hub', 'Electronics', 1299, false),
+                                                           ('Bluetooth Speaker', 'Electronics', 1999, true),
+                                                           ('27-inch Monitor', 'Electronics', 13999, true),
+                                                           ('Office Chair', 'Furniture', 6499, true),
+                                                           ('Study Table', 'Furniture', 4999, false),
+                                                           ('Bookshelf', 'Furniture', 3499, true),
+                                                           ('Notebook Pack', 'Stationery', 199, true),
+                                                           ('Gel Pen Set', 'Stationery', 149, true),
+                                                           ('Desk Organizer', 'Stationery', 449, false),
+                                                           ('Water Bottle', 'Kitchen', 349, true),
+                                                           ('Coffee Mug', 'Kitchen', 249, true),
+                                                           ('Electric Kettle', 'Kitchen', 1199, true),
+                                                           ('Laptop Backpack', 'Accessories', 1599, true);
